@@ -1,0 +1,218 @@
+[
+  {
+    "id": "TC-01",
+    "category": "Normal Intent",
+    "input": "Halo selamat pagi admin",
+    "expected_intent": "salam_sapaan",
+    "expected_status": "normal",
+    "notes": "Sapaan standar awal percakapan"
+  },
+  {
+    "id": "TC-02",
+    "category": "Normal Intent",
+    "input": "Mau lihat katalog baju kemeja dan dress wanita terbaru dong",
+    "expected_intent": "katalog_produk",
+    "expected_status": "normal",
+    "notes": "Menanyakan katalog dan variasi produk baju"
+  },
+  {
+    "id": "TC-03",
+    "category": "Normal Intent",
+    "input": "Ada diskon atau promo belanja apa saja hari ini?",
+    "expected_intent": "harga_promo",
+    "expected_status": "normal",
+    "notes": "Menanyakan promo diskon dan harga pakaian"
+  },
+  {
+    "id": "TC-04",
+    "category": "Normal Intent",
+    "input": "Bagaimana syarat dan skema cicilan 0 persen untuk beli baju?",
+    "expected_intent": "skema_cicilan",
+    "expected_status": "normal",
+    "notes": "Pertanyaan inti skema cicilan, bunga dan tenor"
+  },
+  {
+    "id": "TC-05",
+    "category": "Normal Intent",
+    "input": "Apakah bisa bayar pesanan dengan transfer BCA atau QRIS?",
+    "expected_intent": "metode_pembayaran",
+    "expected_status": "normal",
+    "notes": "Menanyakan metode pembayaran transfer bank dan QRIS"
+  },
+  {
+    "id": "TC-06",
+    "category": "Normal Intent",
+    "input": "Berapa ongkos kirim dan estimasi pengiriman kurir ke Jakarta?",
+    "expected_intent": "pengiriman_ongkir",
+    "expected_status": "normal",
+    "notes": "Menanyakan ongkir dan ekspedisi pengiriman"
+  },
+  {
+    "id": "TC-07",
+    "category": "Normal Intent",
+    "input": "Kalau bajunya kekecilan apakah boleh ditukar ukuran?",
+    "expected_intent": "retur_tukar",
+    "expected_status": "normal",
+    "notes": "Menanyakan kebijakan retur dan tukar size"
+  },
+  {
+    "id": "TC-08",
+    "category": "Normal Intent",
+    "input": "Mau cek status pesanan dan lacak nomor resi paket saya",
+    "expected_intent": "status_pesanan",
+    "expected_status": "normal",
+    "notes": "Pelacakan order dan status resi"
+  },
+  {
+    "id": "TC-09",
+    "category": "Normal Intent",
+    "input": "Toko offline buka jam berapa dan alamat butik fisiknya di mana ya?",
+    "expected_intent": "jam_operasional",
+    "expected_status": "normal",
+    "notes": "Jadwal operasional dan lokasi toko fisik"
+  },
+  {
+    "id": "TC-10",
+    "category": "Normal Intent",
+    "input": "Saya mau komplain pakaian salah kirim dan bicara dengan admin customer service",
+    "expected_intent": "komplain_cs",
+    "expected_status": "normal",
+    "notes": "Keluhan dan permintaan CS manusia"
+  },
+  {
+    "id": "TC-11",
+    "category": "Normal Intent",
+    "input": "Apa saja menu bantuan dan fitur yang bisa saya tanyakan di bot ini?",
+    "expected_intent": "bantuan_panduan",
+    "expected_status": "normal",
+    "notes": "Panduan bot dan kapabilitas asisten"
+  },
+  {
+    "id": "TC-12",
+    "category": "Normal Intent",
+    "input": "Terima kasih banyak atas informasinya min, sangat jelas",
+    "expected_intent": "terima_kasih_pamit",
+    "expected_status": "normal",
+    "notes": "Ucapan penutup dan terima kasih"
+  },
+  {
+    "id": "TC-13",
+    "category": "Variasi Slang & Singkatan",
+    "input": "dp nya brp klo mau cicil bju kemeja?",
+    "expected_intent": "skema_cicilan",
+    "expected_status": "normal",
+    "notes": "Singkatan dp, brp, klo, bju dengan intent cicilan"
+  },
+  {
+    "id": "TC-14",
+    "category": "Variasi Slang & Singkatan",
+    "input": "ongkir k jkt brp hari sampe ya?",
+    "expected_intent": "pengiriman_ongkir",
+    "expected_status": "normal",
+    "notes": "Singkatan ongkir k jkt brp sampe"
+  },
+  {
+    "id": "TC-15",
+    "category": "Variasi Slang & Singkatan",
+    "input": "paket ku blm nyampe pdhl sdh 3 hari",
+    "expected_intent": "status_pesanan",
+    "expected_status": "normal",
+    "notes": "Slang blm nyampe pdhl sdh untuk lacak pesanan"
+  },
+  {
+    "id": "TC-16",
+    "category": "Variasi Slang & Singkatan",
+    "input": "bisa tuker sz ga min kekecilan bgt",
+    "expected_intent": "retur_tukar",
+    "expected_status": "normal",
+    "notes": "Slang tuker sz ga kekecilan bgt"
+  },
+  {
+    "id": "TC-17",
+    "category": "Variasi Slang & Singkatan",
+    "input": "bs bayar pke spaylater atau kredivo ga",
+    "expected_intent": "skema_cicilan",
+    "expected_status": "normal",
+    "notes": "Slang bs pke spaylater kredivo untuk cicilan"
+  },
+  {
+    "id": "TC-18",
+    "category": "Variasi Typo & Informal",
+    "input": "haaaalo min mau liat bju gamis donggg",
+    "expected_intent": "katalog_produk",
+    "expected_status": "normal",
+    "notes": "Karakter berulang haaaalo, bju gamis donggg"
+  },
+  {
+    "id": "TC-19",
+    "category": "Variasi Typo & Informal",
+    "input": "makasiiiii yaa mimin infonya",
+    "expected_intent": "terima_kasih_pamit",
+    "expected_status": "normal",
+    "notes": "Karakter berulang makasiiiii yaa mimin"
+  },
+  {
+    "id": "TC-20",
+    "category": "Pertanyaan Ambigu",
+    "input": "Apakah biaya ongkir pengiriman bajunya bisa sekalian dicicil?",
+    "expected_intent": "ambigu",
+    "expected_status": "ambigu",
+    "notes": "Ambigu antara pengiriman_ongkir dan skema_cicilan"
+  },
+  {
+    "id": "TC-21",
+    "category": "Pertanyaan Ambigu",
+    "input": "Berapa harga baju gamis ini kalau saya ambil cicilan 6 bulan?",
+    "expected_intent": "ambigu",
+    "expected_status": "ambigu",
+    "notes": "Ambigu antara harga_promo dan skema_cicilan"
+  },
+  {
+    "id": "TC-22",
+    "category": "Pertanyaan Ambigu",
+    "input": "Bisa bayar sistem COD di tempat tapi sambil dicicil tenor 3 bulan?",
+    "expected_intent": "ambigu",
+    "expected_status": "ambigu",
+    "notes": "Ambigu antara metode_pembayaran (COD) dan skema_cicilan"
+  },
+  {
+    "id": "TC-23",
+    "category": "Pertanyaan Ambigu",
+    "input": "Kalau mau tukar ukuran baju yang dibeli secara cicilan gimana ya?",
+    "expected_intent": "ambigu",
+    "expected_status": "ambigu",
+    "notes": "Ambigu antara retur_tukar dan skema_cicilan"
+  },
+  {
+    "id": "TC-24",
+    "category": "Fallback / Out-of-Scope",
+    "input": "Bagaimana resep cara memasak nasi goreng spesial pedas?",
+    "expected_intent": "fallback",
+    "expected_status": "fallback",
+    "notes": "Di luar lingkup domain retail pakaian dan cicilan baju"
+  },
+  {
+    "id": "TC-25",
+    "category": "Fallback / Out-of-Scope",
+    "input": "cuaca hari ini di planet mars bagaimana?",
+    "expected_intent": "fallback",
+    "expected_status": "fallback",
+    "notes": "Pertanyaan astronomi tidak relevan dengan toko retail"
+  },
+  {
+    "id": "TC-26",
+    "category": "Fallback Validasi Input",
+    "input": "   ",
+    "expected_intent": "fallback",
+    "expected_status": "fallback",
+    "notes": "Input hanya berisi spasi kosong"
+  },
+  {
+    "id": "TC-27",
+    "category": "Fallback Simbol / Noise",
+    "input": "????!@#$%^",
+    "expected_intent": "fallback",
+    "expected_status": "fallback",
+    "notes": "Input hanya karakter simbol tanpa kata yang bermakna"
+  }
+]

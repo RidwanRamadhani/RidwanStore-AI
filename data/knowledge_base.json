@@ -1,0 +1,568 @@
+{
+  "store_info": {
+    "name": "RidwanStore AI Fashion & Retail",
+    "tagline": "Belanja Busana Modis, Nyaman, dan Cicilan Ringan 0%",
+    "phone": "0896-6825-1739",
+    "email": "rramadhani738@gmail.com",
+    "whatsapp_link": "https://wa.me/6289668251739?text=Halo%20Admin%20RidwanStore%20AI,%20saya%20butuh%20bantuan%20layanan%20toko",
+    "address": "Jl. Sukajadi No. 128, Bandung, Jawa Barat",
+    "hours": "Senin - Minggu: 08.00 - 21.00 WIB"
+  },
+  "intents": [
+    {
+      "id": "salam_sapaan",
+      "name": "Salam & Sapaan",
+      "description": "Menyapa pengguna dan memberikan pengenalan singkat toko serta kesiapan melayani.",
+      "keywords_weighted": {
+        "halo": 3.0,
+        "hai": 3.0,
+        "hi": 2.5,
+        "hello": 2.5,
+        "pagi": 2.5,
+        "siang": 2.5,
+        "sore": 2.5,
+        "malam": 2.5,
+        "assalamualaikum": 3.0,
+        "permisi": 2.0,
+        "admin": 2.0,
+        "min": 2.0,
+        "bot": 1.5,
+        "punten": 2.5
+      },
+      "training_phrases": [
+        "halo admin",
+        "hai min",
+        "halo selamat pagi",
+        "selamat siang kak",
+        "selamat sore min",
+        "selamat malam",
+        "assalamualaikum kak",
+        "hai ada orang kah",
+        "halo",
+        "permisi mau tanya",
+        "hai bot",
+        "hallo kak",
+        "hi min",
+        "punten min",
+        "pagi kak"
+      ],
+      "responses": [
+        "Halo Kak! Selamat datang di **RidwanStore AI**. Saya asisten virtual siap membantu informasi katalog baju, skema cicilan 0%, promo, pengiriman, dan layanan toko. Ada yang bisa saya bantu hari ini?",
+        "Hai Kak! Senang sekali bisa menyapa Anda di **RidwanStore AI**. Butuh rekomendasi koleksi baju terbaru atau info skema cicilan ringan? Silakan beri tahu saya ya!",
+        "Halo! Selamat datang di layanan asisten retail kami. Silakan tanyakan seputar koleksi pakaian, simulasi cicilan, ongkir, atau promo menarik kami."
+      ],
+      "suggested_chips": [
+        "Lihat Katalog Baju",
+        "Skema Cicilan 0%",
+        "Promo & Diskon Hari Ini",
+        "Cek Ongkir"
+      ]
+    },
+    {
+      "id": "katalog_produk",
+      "name": "Katalog Produk & Ukuran",
+      "description": "Menampilkan informasi koleksi baju, jenis pakaian, kategori, dan panduan ukuran.",
+      "keywords_weighted": {
+        "katalog": 4.0,
+        "koleksi": 3.5,
+        "produk": 3.0,
+        "pria": 3.5,
+        "wanita": 3.5,
+        "cowok": 3.0,
+        "cewek": 3.0,
+        "gamis": 3.5,
+        "kemeja": 3.5,
+        "dress": 3.5,
+        "jaket": 3.0,
+        "celana": 3.0,
+        "kaos": 3.0,
+        "blouse": 3.0,
+        "size chart": 4.0,
+        "model": 2.5,
+        "stok": 2.5,
+        "terbaru": 2.0,
+        "baju": 1.0,
+        "pakaian": 1.0,
+        "ukuran": 1.0
+      },
+      "training_phrases": [
+        "lihat katalog baju dong",
+        "ada koleksi apa saja",
+        "mau lihat baju gamis dan kemeja",
+        "katalog produk terbaru",
+        "ada baju pria dan wanita apa saja",
+        "baju pria",
+        "katalog baju pria",
+        "koleksi baju pria ada apa saja",
+        "baju cowok",
+        "baju wanita",
+        "katalog baju wanita",
+        "koleksi baju wanita ada apa saja",
+        "baju cewek",
+        "panduan size chart baju",
+        "tersedia ukuran apa saja",
+        "apakah ada ukuran jumbo atau xxl",
+        "mau cek model jaket dan dress",
+        "koleksi baju lebaran atau casual",
+        "ada model celana dan kaos apa aja",
+        "stok baju kemeja masih ada ga",
+        "bju gamis nya model apa aja",
+        "size chart nya min"
+      ],
+      "responses": [
+        "Berikut pilihan kategori koleksi busana terbaik di **RidwanStore AI**:\n• **Pakaian Wanita**: Gamis Modern, Casual Dress, Blouse Elegan, & Outer Cardigan (IDR 129.000 - 389.000)\n• **Pakaian Pria**: Kemeja Formal/Casual, Polo Shirt, Jaket Denim, & Celana Chino (IDR 149.000 - 429.000)\n• **Pilihan Ukuran**: Mulai dari S, M, L, XL, hingga Jumbo XXL (Tersedia panduan Size Chart lengkap lingkar dada & panjang badan).\n\nSemua produk original dan dapat dicicil 0% lho Kak!",
+        "Kami memiliki lebih dari 150+ variasi model pakaian casual, busana muslim, dan semi-formal. Tersedia ukuran S sampai XXL dengan bahan katun combed, linen premium, dan silk blend. Mau cek koleksi pria atau wanita Kak?"
+      ],
+      "suggested_chips": [
+        "Panduan Size Chart",
+        "Baju Pria",
+        "Baju Wanita",
+        "Bisa Dicicil Berapa?"
+      ]
+    },
+    {
+      "id": "harga_promo",
+      "name": "Harga, Diskon & Promo",
+      "description": "Menjelaskan kisaran harga produk, diskon berjalan, voucher belanja, dan penawaran hemat.",
+      "keywords_weighted": {
+        "harga": 3.5,
+        "promo": 3.5,
+        "diskon": 3.5,
+        "potongan": 3.0,
+        "voucher": 3.0,
+        "sale": 3.0,
+        "murah": 2.5,
+        "cashback": 2.5,
+        "payday": 3.0,
+        "flash": 2.5,
+        "kupon": 2.5,
+        "paket": 2.0,
+        "bundle": 2.5,
+        "hemat": 2.0
+      },
+      "training_phrases": [
+        "berapa harga baju nya",
+        "ada promo apa hari ini",
+        "apakah ada diskon untuk pembelian baru",
+        "kode voucher diskon belanja",
+        "promo payday diskon berapa persen",
+        "kisaran harga pakaian di sini berapaan",
+        "ada sale flash sale gak",
+        "lagi ada potongan harga atau cashback",
+        "paket bundle hemat baju",
+        "hrg kemeja diskon ga",
+        "promo akhir bulan",
+        "ada kupon diskon baju"
+      ],
+      "responses": [
+        "Spesial bulan ini di **RidwanStore AI**, kami menghadirkan promo menarik:\n1. **Payday Mega Sale**: Diskon hingga 35% untuk koleksi Kemeja & Dress pilihan.\n2. **Voucher Pengguna Baru**: Potongan IDR 25.000 (Gunakan kode: `RIDWAN25`) min. belanja 150rb.\n3. **Bundle Hemat**: Beli 2 Baju dapat diskon ekstra 10% + Gratis Ongkir Pulau Jawa!\n\nKisaran harga produk kami mulai dari IDR 99.000 s.d. IDR 450.000.",
+        "Hari ini ada diskon spesial hingga 35% untuk item pilihan dan cashback 5% untuk pembayaran via QRIS/Transfer. Jangan lewatkan juga promo cicilan bunga 0% untuk pembelian minimal 300 ribu!"
+      ],
+      "suggested_chips": [
+        "Kode Voucher Belanja",
+        "Skema Cicilan 0%",
+        "Lihat Katalog Produk",
+        "Gratis Ongkir"
+      ]
+    },
+    {
+      "id": "skema_cicilan",
+      "name": "Skema & Simulasi Cicilan",
+      "description": "Menjelaskan tata cara, ketentuan tenor, bunga 0%, syarat pendaftaran, dan simulasi angsuran baju.",
+      "keywords_weighted": {
+        "cicil": 4.0,
+        "cicilan": 4.0,
+        "nyicil": 4.0,
+        "angsuran": 4.0,
+        "tenor": 3.5,
+        "bunga": 3.0,
+        "kredivo": 3.5,
+        "spaylater": 3.5,
+        "paylater": 3.5,
+        "akulaku": 3.5,
+        "syarat": 3.0,
+        "dp": 3.5,
+        "uang muka": 3.5,
+        "simulasi": 3.5,
+        "ktp": 2.5,
+        "kartu kredit": 3.0,
+        "tanpa kartu": 3.5
+      },
+      "training_phrases": [
+        "bagaimana cara cicil baju di sini",
+        "apakah bisa dicicil tanpa kartu kredit",
+        "syarat cicilan baju apa saja",
+        "skema tenor cicilan berapa bulan",
+        "bunga cicilan berapa persen",
+        "apakah cicilan 0 persen beneran",
+        "bisa cicil pakai spaylater atau kredivo",
+        "apakah ada dp uang muka untuk cicil",
+        "simulasi cicilan baju 500 ribu 3 bulan",
+        "mau nyicil baju kemeja",
+        "bisa nyicil ga min",
+        "dp nya brp kalau mau cicil",
+        "cicilan 6 bulan kena bunga berapa",
+        "syarat kredit baju apa aja",
+        "bisa cicil 12 bulan"
+      ],
+      "responses": [
+        "Bisa banget Kak! Di **RidwanStore AI**, Anda bisa belanja baju impian dengan fasilitas cicilan ringan:\n\n📌 **Ketentuan & Fasilitas Cicilan**:\n• **Pilihan Tenor**: 3 bulan, 6 bulan, dan 12 bulan.\n• **Bunga**: **0% Bunga** untuk tenor 3 bulan (Khusus promo) dan 1.5% flat untuk tenor 6-12 bulan.\n• **Down Payment (DP)**: **DP 0% (Tanpa Uang Muka)** untuk mitra PayLater terverifikasi.\n• **Mitra Resmi**: Kredivo, SPayLater, Akulaku, Indodana, serta Kartu Kredit (BCA, Mandiri, BNI, BRI).\n\n📌 **Syarat Pengajuan (Tanpa Kartu Kredit)**:\n1. WNI berumur minimal 18 tahun.\n2. Memiliki KTP & akun aktif di mitra PayLater terkait.\n3. Minimal transaksi cicilan mulai dari IDR 200.000.\n\nContoh simulasi: Baju total Rp 300.000 cicilan 3 bulan = Rp 100.000 / bulan (Bunga 0%)!",
+        "Skema cicilan di toko kami sangat mudah dan fleksibel! Bisa tanpa kartu kredit lewat Kredivo, SPayLater, atau Akulaku dengan DP 0% dan tenor 3, 6, hingga 12 bulan. Transaksi langsung disetujui dalam hitungan menit!"
+      ],
+      "suggested_chips": [
+        "Hitung Simulasi Cicilan",
+        "Syarat Cicilan Tanpa Kartu",
+        "Metode Pembayaran Lain",
+        "Katalog Baju 200rb-an"
+      ]
+    },
+    {
+      "id": "metode_pembayaran",
+      "name": "Metode Pembayaran",
+      "description": "Menyediakan informasi saluran pembayaran tunai, non-tunai, transfer bank, QRIS, dan COD.",
+      "keywords_weighted": {
+        "pembayaran": 3.5,
+        "bayar": 3.5,
+        "metode": 3.0,
+        "transfer": 3.5,
+        "bca": 3.0,
+        "mandiri": 3.0,
+        "bri": 3.0,
+        "bni": 3.0,
+        "qris": 3.5,
+        "cod": 4.0,
+        "gopay": 3.0,
+        "ovo": 3.0,
+        "dana": 3.0,
+        "shopeepay": 3.0,
+        "rekening": 3.0,
+        "tempat": 2.5
+      },
+      "training_phrases": [
+        "apa saja metode pembayaran yang tersedia",
+        "bisa bayar pakai apa saja",
+        "apakah bisa transfer bca atau mandiri",
+        "bisa bayar lewat qris instan",
+        "apakah bisa bayar di tempat atau cod",
+        "apakah menerima gopay dana dan ovo",
+        "nomor rekening toko untuk transfer",
+        "cara bayar pesanan bagaimana",
+        "bisa bayar cod ga min",
+        "rekening bca toko berapa",
+        "bisa shopeepay ga"
+      ],
+      "responses": [
+        "Kami menyediakan berbagai metode pembayaran aman dan instan:\n1. **Transfer Bank (Virtual Account)**: BCA, Mandiri, BRI, BNI, & Permata (Verifikasi otomatis 24 jam).\n2. **QRIS & E-Wallet**: Scan QRIS untuk semua e-wallet (GoPay, OVO, DANA, ShopeePay, LinkAja).\n3. **Cash on Delivery (COD)**: Bayar tunai di tempat saat kurir mengantar (Maks. belanja IDR 500.000).\n4. **Cicilan / PayLater**: SPayLater, Kredivo, Akulaku, & Kartu Kredit Visa/Mastercard.",
+        "Kakak bisa membayar dengan Transfer Bank (BCA, Mandiri, BRI), QRIS instan bebas admin, COD (Bayar di tempat), maupun Cicilan PayLater. Sangat fleksibel Kak!"
+      ],
+      "suggested_chips": [
+        "Syarat Bayar COD",
+        "Skema Cicilan PayLater",
+        "Konfirmasi Pembayaran",
+        "Cek Ongkir"
+      ]
+    },
+    {
+      "id": "pengiriman_ongkir",
+      "name": "Pengiriman & Ongkir",
+      "description": "Menjelaskan jasa ekspedisi pengiriman, tarif ongkos kirim, perkiraan durasi paket tiba, dan syarat gratis ongkir.",
+      "keywords_weighted": {
+        "pengiriman": 3.5,
+        "kirim": 3.5,
+        "ongkir": 4.0,
+        "ekspedisi": 3.5,
+        "kurir": 3.0,
+        "jne": 3.0,
+        "jnt": 3.0,
+        "sicepat": 3.0,
+        "anteraja": 3.0,
+        "estimasi": 3.0,
+        "sampai": 2.5,
+        "gratis ongkir": 4.0,
+        "free ongkir": 4.0,
+        "tarif": 3.0,
+        "luar kota": 2.5,
+        "jakarta": 2.0,
+        "bandung": 2.0
+      },
+      "training_phrases": [
+        "berapa ongkos kirim ke jakarta",
+        "ongkir ke bandung berapa ya",
+        "pakai ekspedisi apa saja untuk pengiriman",
+        "apakah ada gratis ongkir atau free ongkir",
+        "berapa lama estimasi pengiriman sampai",
+        "kurir pengiriman pakai jne atau jnt",
+        "pengiriman dari mana lokasinya",
+        "ongkir k jkt brp",
+        "ada free ongkir ga",
+        "brp hari sampe paketnya",
+        "bisa kirim ke luar pulau jawa ga"
+      ],
+      "responses": [
+        "Informasi pengiriman **RidwanStore AI**:\n• **Pilihan Ekspedisi**: JNE (Reg/YES), J&T Express, SiCepat, & Anteraja.\n• **Asal Pengiriman**: Dikirim dari Gudang Utama Bandung, Jawa Barat.\n• **Estimasi Waktu Tiba**:\n  - Jabodetabek & Jawa Barat: 1 - 2 hari kerja.\n  - Pulau Jawa lainnya: 2 - 3 hari kerja.\n  - Luar Pulau Jawa: 3 - 5 hari kerja.\n• **Promo Gratis Ongkir**: Otomatis dapat Subsidi Ongkir hingga IDR 20.000 dengan min. belanja IDR 150.000!",
+        "Kami bekerja sama dengan JNE, J&T, SiCepat, dan Anteraja. Tarif mulai dari Rp 10.000 untuk area Jabodetabek/Bandung dan ada program Free Ongkir untuk belanja di atas Rp 150.000."
+      ],
+      "suggested_chips": [
+        "Syarat Gratis Ongkir",
+        "Cek Status Pesanan / Resi",
+        "Metode Pembayaran COD",
+        "Katalog Produk"
+      ]
+    },
+    {
+      "id": "retur_tukar",
+      "name": "Retur & Penukaran Barang",
+      "description": "Menjelaskan syarat dan prosedur tukar ukuran (size) atau pengembalian baju rusak/cacat produksi.",
+      "keywords_weighted": {
+        "retur": 4.0,
+        "tukar": 4.0,
+        "kembalikan": 3.5,
+        "kebijakan": 2.5,
+        "garansi": 3.0,
+        "cacat": 3.5,
+        "rusak": 3.5,
+        "salah ukuran": 3.5,
+        "kekecilan": 3.5,
+        "kebesaran": 3.5,
+        "syarat retur": 3.5,
+        "ganti": 3.0,
+        "refund": 3.5,
+        "uang kembali": 3.5
+      },
+      "training_phrases": [
+        "apakah bisa tukar ukuran jika kekecilan",
+        "baju kebesaran bisa ditukar ga",
+        "bagaimana syarat dan ketentuan retur barang",
+        "baju yang datang robek atau cacat jahitan",
+        "berapa hari batas waktu pengajuan retur",
+        "apakah uang bisa kembali atau refund",
+        "mau komplain tukar baju yang salah size",
+        "bisa tuker sz ga min",
+        "klo kekecilan bs tuker",
+        "garansi retur berapa lama",
+        "retur barang syaratnya apa"
+      ],
+      "responses": [
+        "Kepuasan Kakak adalah prioritas kami! Kami menyediakan **Garansi Tukar & Retur 100%**:\n\n📋 **Syarat & Ketentuan Penukaran**:\n1. Pengajuan maksimal **3x24 jam** sejak paket berstatus diterima menurut kurir.\n2. Label harga / hangtag masih terpasang utuh & pakaian belum dicuci/dipakai bepergian.\n3. Sertakan video unboxing pembukaan paket saat barang pertama kali tiba.\n\n🔄 **Alasan yang Diterima**:\n• Salah kirim size/warna dari pihak toko (Ongkir retur 100% ditanggung toko).\n• Tukar size karena kekecilan/kebesaran (Bisa tukar model sejenis selama stok tersedia).\n• Cacat jahitan / robek produksi (Langsung diganti unit baru).",
+        "Bisa banget ditukar Kak! Jika baju kekecilan atau kebesaran, Kakak bisa mengajukan tukar size maksimal 3 hari setelah barang diterima dengan kondisi hangtag masih lengkap dan belum dicuci."
+      ],
+      "suggested_chips": [
+        "Hubungi CS untuk Retur",
+        "Panduan Size Chart",
+        "Cek Status Pesanan",
+        "Skema Cicilan"
+      ]
+    },
+    {
+      "id": "status_pesanan",
+      "name": "Status Pesanan & Lacak Resi",
+      "description": "Membantu melacak paket pesanan, mengecek nomor resi pengiriman, dan menangani paket yang belum tiba.",
+      "keywords_weighted": {
+        "resi": 4.0,
+        "lacak": 3.5,
+        "tracking": 3.5,
+        "pesanan": 3.5,
+        "order": 3.0,
+        "status": 3.0,
+        "paket": 3.0,
+        "belum sampai": 3.5,
+        "blm nyampe": 4.0,
+        "terlambat": 3.0,
+        "cek resi": 4.0,
+        "posisi": 2.5,
+        "kurir": 2.5
+      },
+      "training_phrases": [
+        "bagaimana cara cek status pesanan saya",
+        "mau lacak nomor resi pengiriman",
+        "paket saya belum sampai kenapa ya",
+        "resi jne pesanan saya berapa",
+        "blm nyampe paket bajunya",
+        "posisi paket baju saya sudah sampai mana",
+        "cara tracking pesanan yang sudah dibayar",
+        "paket terlambat dari estimasi",
+        "cek resi orderan saya dong min",
+        "paket blm dtg jg",
+        "lacak order baju"
+      ],
+      "responses": [
+        "Untuk mengecek status pesanan & lacak resi pengiriman:\n1. Nomor Resi otomatis dikirimkan via WhatsApp / Email setelah pesanan di-pickup oleh kurir (paling lambat 1x24 jam kerja).\n2. Kakak bisa memasukkan Nomor Pesanan / Resi di menu **Lacak Resi** pada website kami atau langsung di portal kurir (JNE / J&T / SiCepat).\n\nJika paket belum sampai melewati estimasi pengiriman, silakan kirimkan **Nomor Pesanan (contoh: MDS-8892)** kepada CS kami agar kami bantu follow up langsung ke pihak kurir!",
+        "Silakan siapkan nomor pesanan atau nomor resi paket Kakak ya. Tim operasional kami siap membantu melacak posisi terkini paket kurir dan memastikan baju sampai tepat waktu."
+      ],
+      "suggested_chips": [
+        "Hubungi CS untuk Cek Resi",
+        "Estimasi Pengiriman",
+        "Komplain Pesanan",
+        "Skema Cicilan"
+      ]
+    },
+    {
+      "id": "jam_operasional",
+      "name": "Jam Operasional & Alamat Toko",
+      "description": "Menyampaikan jadwal buka toko fisik/online, waktu layanan admin, dan lokasi offline store.",
+      "keywords_weighted": {
+        "jam": 3.0,
+        "buka": 3.5,
+        "tutup": 3.0,
+        "operasional": 3.5,
+        "jadwal": 3.0,
+        "alamat": 3.5,
+        "lokasi": 3.5,
+        "toko fisik": 3.5,
+        "butik": 3.0,
+        "offline": 3.5,
+        "offline store": 3.5,
+        "hari kerja": 2.5,
+        "weekend": 2.5,
+        "dimana": 2.5
+      },
+      "training_phrases": [
+        "toko buka jam berapa ya",
+        "jam operasional pelayanan toko",
+        "alamat toko offline atau butik fisik di mana",
+        "apakah hari sabtu minggu tetap buka",
+        "bisa datang langsung ke toko fisik gak",
+        "lokasi store ada di kota mana",
+        "jadwal customer service buka jam berapa",
+        "buka hari apa aja min",
+        "alamat store dmn",
+        "offline store ada di mana"
+      ],
+      "responses": [
+        "Berikut jadwal operasional & lokasi **RidwanStore AI**:\n\n⏰ **Jam Pelayanan & Chat Online**:\n• Buka setiap hari: **Senin - Minggu (08.00 - 21.00 WIB)**.\n• Pesanan masuk sebelum pukul 15.00 WIB akan dikirim pada hari yang sama.\n\n📍 **Alamat Butik Offline**:\n• **Jl. Sukajadi No. 128, Pasteur, Kota Bandung, Jawa Barat** (Tersedia fitting room nyaman dan koleksi lengkap).",
+        "Kami melayani setiap hari dari jam 08.00 pagi sampai 21.00 malam WIB. Kakak juga bisa berkunjung langsung ke butik fisik kami di Jl. Sukajadi No. 128, Bandung untuk mencoba baju langsung!"
+      ],
+      "suggested_chips": [
+        "Alamat di Google Maps",
+        "Katalog Koleksi Toko",
+        "Hubungi CS WhatsApp",
+        "Pengiriman & Ongkir"
+      ]
+    },
+    {
+      "id": "komplain_cs",
+      "name": "Komplain & Hubungi CS Manusia",
+      "description": "Menghubungkan pelanggan dengan customer service representatif manusia untuk masalah khusus atau keluhan.",
+      "keywords_weighted": {
+        "komplain": 4.0,
+        "cs": 3.5,
+        "customer service": 4.0,
+        "manusia": 3.5,
+        "admin manusia": 4.0,
+        "bicara": 3.0,
+        "hubungi": 3.0,
+        "keluhan": 3.5,
+        "whatsapp": 3.5,
+        "wa": 3.0,
+        "telepon": 3.0,
+        "bantuan cs": 3.5,
+        "kecewa": 3.0,
+        "salah kirim": 3.5
+      },
+      "training_phrases": [
+        "mau bicara dengan admin atau cs manusia",
+        "bisa hubungi customer service sekarang",
+        "saya mau komplain pesanan saya bermasalah",
+        "ada nomor whatsapp cs toko",
+        "mau ngomong sama orang bukan bot",
+        "hubungkan dengan staf pelayanan",
+        "ada kendala pada pakaian yang diterima",
+        "nomor wa admin berapa min",
+        "mau komplain barang salah kirim",
+        "cs wa nya brp"
+      ],
+      "responses": [
+        "Mohon maaf atas kendala atau ketidaknyamanan yang Kakak alami 🙏. Tim Customer Care kami siap membantu secara personal:\n\n📲 **WhatsApp CS**: [**0896-6825-1739**](https://wa.me/6289668251739?text=Halo%20Admin%20RidwanStore%20AI,%20saya%20butuh%20bantuan) (Klik tombol di bawah)\n📧 **Email**: **rramadhani738@gmail.com**\n⏰ **Jam Respons Cepat**: Setiap hari pukul 08.00 - 21.00 WIB.\n\nMohon sertakan Nomor Pesanan dan foto/video kendala agar dapat segera kami tangani ya Kak!",
+        "Tentu Kak! Jika membutuhkan bantuan langsung dari staf manusia kami, silakan hubungi WhatsApp resmi di [**0896-6825-1739**](https://wa.me/6289668251739?text=Halo%20Admin%20RidwanStore%20AI,%20saya%20butuh%20bantuan). Tim kami akan merespons dalam waktu 5-10 menit."
+      ],
+      "suggested_chips": [
+        "Chat WhatsApp CS",
+        "Syarat Retur Barang",
+        "Cek Status Resi",
+        "Jam Operasional"
+      ]
+    },
+    {
+      "id": "bantuan_panduan",
+      "name": "Bantuan & Panduan Bot",
+      "description": "Menjelaskan kapabilitas chatbot dan daftar topik yang dapat ditanyakan pengguna.",
+      "keywords_weighted": {
+        "bantuan": 3.5,
+        "panduan": 3.5,
+        "help": 3.0,
+        "menu": 3.0,
+        "fitur": 3.0,
+        "bisa apa": 3.5,
+        "cara pakai": 3.5,
+        "apa saja": 2.5,
+        "tanya apa": 3.0,
+        "instruksi": 2.5
+      },
+      "training_phrases": [
+        "apa saja yang bisa ditanyakan di sini",
+        "kamu bisa bantu apa saja",
+        "menu bantuan dan fitur chatbot",
+        "bagaimana cara menggunakan bot ini",
+        "panduan belanja dan cicilan baju",
+        "tampilkan daftar menu yang tersedia",
+        "bot bisa apa aja",
+        "help menu dong min",
+        "tanya apa aja yang bisa"
+      ],
+      "responses": [
+        "Halo! Saya adalah **Virtual Assistant Toko RidwanStore AI**. Berikut topik yang dapat Kakak tanyakan:\n\n1. 👗 **Katalog & Ukuran**: Koleksi kemeja, dress, gamis, jaket, dan size chart.\n2. 💳 **Skema Cicilan**: Bunga 0%, tenor 3/6/12 bulan, syarat PayLater tanpa kartu kredit.\n3. 💰 **Harga & Promo**: Diskon payday, voucher belanja, dan bundle hemat.\n4. 💵 **Metode Bayar**: Transfer bank, QRIS instan, COD bayar di tempat.\n5. 🚚 **Ongkir & Pengiriman**: Ekspedisi JNE/J&T, estimasi hari, dan syarat gratis ongkir.\n6. 🔄 **Retur & Garansi**: Kebijakan tukar ukuran atau baju cacat.\n7. 📦 **Status Pesanan**: Lacak resi paket belum sampai.\n8. ⏰ **Jam & Toko Fisik**: Jadwal operasional dan alamat butik Bandung.\n9. 🧑‍💼 **Customer Service**: Sambungan ke CS manusia via WhatsApp.",
+        "Kakak bisa menanyakan apa saja seputar baju, skema cicilan 0%, metode pembayaran COD/transfer, cek ongkir, syarat retur, dan promo terbaru. Cukup ketik pertanyaan Kakak dengan santai!"
+      ],
+      "suggested_chips": [
+        "Skema Cicilan 0%",
+        "Katalog Baju Terbaru",
+        "Cek Ongkir & Ekspedisi",
+        "Hubungi Admin CS"
+      ]
+    },
+    {
+      "id": "terima_kasih_pamit",
+      "name": "Terima Kasih & Penutup",
+      "description": "Merespons ucapan terima kasih atau pamit dari pelanggan dengan santun.",
+      "keywords_weighted": {
+        "terima kasih": 3.5,
+        "makasih": 3.5,
+        "makasi": 3.5,
+        "thanks": 3.0,
+        "thank you": 3.0,
+        "tq": 2.5,
+        "thx": 2.5,
+        "ok": 2.0,
+        "oke": 2.0,
+        "sip": 2.5,
+        "siap": 2.0,
+        "dadah": 2.5,
+        "bye": 2.5,
+        "sampai jumpa": 3.0
+      },
+      "training_phrases": [
+        "terima kasih banyak admin",
+        "makasih ya infonya sangat membantu",
+        "thanks min",
+        "makasih banyak kak",
+        "oke siap makasih",
+        "thank you so much",
+        "sip infonya lengkap",
+        "makasi min",
+        "dadah sampai jumpa",
+        "bye bye",
+        "oke terimakasih",
+        "thx ya"
+      ],
+      "responses": [
+        "Sama-sama Kak! Senang sekali bisa membantu Anda. Jika ada pertanyaan lain seputar baju atau cicilan, jangan ragu untuk menyapa kembali ya. Selamat berbelanja di **RidwanStore AI**! ✨",
+        "Terima kasih kembali Kak! Semoga belanja baju barunya menyenangkan. Have a wonderful day! 😊"
+      ],
+      "suggested_chips": [
+        "Lihat Katalog Lagi",
+        "Simulasi Cicilan Baju",
+        "Mulai Chat Baru"
+      ]
+    }
+  ]
+}

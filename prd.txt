@@ -1,0 +1,31 @@
+Buatkan aplikasi web chatbot untuk proyek UAS mata kuliah Kecerdasan Buatan dengan tema "Chatbot / Virtual Assistant".
+
+Konteks & Studi Kasus:
+- Studi kasus: Asisten Katalog, Cicilan & Layanan Toko Retail (membantu pelanggan menanyakan katalog produk, harga & promo, metode pembayaran, skema cicilan, pengiriman/ongkir, retur/tukar barang, status pesanan, jam operasional, komplain/CS, hingga bantuan/sapaan).
+- Bahasa antarmuka: Bahasa Indonesia
+- Stack yang diinginkan: Python (Flask atau Streamlit) — pilih salah satu yang paling rapi, ringan, mudah dijalankan secara lokal, dan gampang dijelaskan alur kodenya untuk presentasi UAS.
+- Catatan penting: Jangan sekadar membungkus API LLM/AI eksternal tanpa logika inti. Bangun mekanisme pengenalan intent/penalaran yang jelas, terstruktur, transparan, dan dapat dijelaskan tahap demi tahap.
+
+Ketentuan Wajib yang Harus Diimplementasikan:
+1. Minimal 10 intent/topik yang berbeda (usahakan 10–12 intent relevan dengan toko retail & cicilan), masing-masing dilengkapi variasi contoh kalimat masukan (termasuk bahasa gaul/informal, singkatan umum seperti "ongkir", "dp", "cicil", "blm nyampe", serta typo/salah ketik umum).
+2. Basis pengetahuan (knowledge base) terstruktur dalam file terpisah (misalnya JSON atau modul Python terpisah) yang memuat: nama intent, deskripsi, contoh frasa/kata kunci & bobot, template jawaban, serta saran lanjutan/topik terkait.
+3. Mekanisme pengenalan intent dan penalaran yang transparan:
+   - Tahap preprocessing teks (case folding, pembersihan tanda baca/karakter khusus, normalisasi singkatan/typo umum, tokenisasi, dan penghapusan stopword ringan bila perlu).
+   - Perhitungan skor kecocokan tiap intent secara terukur (misalnya kombinasi pencocokan keyword/frasa berbobot + TF-IDF cosine similarity / lexical overlap), lengkap dengan ambang batas kepercayaan (confidence threshold).
+   - Penanganan khusus jika skor dua intent teratas sangat berdekatan (pertanyaan ambigu): berikan klarifikasi/opsi topik yang paling mungkin agar pengguna bisa memperjelas maksudnya.
+4. Penanganan fallback yang jelas saat pesan kosong/hanya spasi, tidak relevan/out-of-scope, atau skor kecocokan di bawah ambang batas: tampilkan pesan ramah, alasan singkat kenapa belum dikenali, serta daftar saran topik/intent yang tersedia agar pengguna bisa mencoba lagi.
+5. Tampilan & fitur aplikasi web:
+   - Beranda / header / panel petunjuk singkat fungsi dan cara penggunaan aplikasi.
+   - Input chat dengan validasi (cegah kirim pesan kosong atau spasi saja) serta tombol/fitur "Reset Percakapan" / mulai ulang skenario.
+   - Area percakapan yang menampilkan balasan bot sekaligus info transparansi proses AI yang mudah dipahami (intent terdeteksi, skor kecocokan/confidence, status normal/ambigu/fallback, dan ringkasan alur pemrosesan) yang bisa dilihat per pesan atau pada panel inspeksi.
+   - Contoh cepat (quick prompt chips) untuk berbagai topik termasuk cicilan, katalog, ongkir, retur, dan pertanyaan ambigu/tidak nyambung agar pengujian mudah.
+
+Struktur Proyek & Dokumentasi:
+- Buat struktur folder yang rapi dan modular (pisahkan modul preprocessing, knowledge base, intent classifier/engine AI, dan UI/server).
+- Sertakan berkas/data atau skrip/panduan untuk membantu pengujian minimal 25 skenario uji (mencakup intent normal, variasi kalimat/typo/singkatan, pertanyaan ambigu, dan fallback).
+- Buat file README.md yang jelas berisi: arsitektur singkat, alur kerja logika AI, struktur folder, cara instalasi dependensi, dan cara menjalankan aplikasi secara lokal.
+
+Instruksi Pengerjaan:
+1. Jelaskan terlebih dahulu rencana arsitektur sistem dan alur logika AI secara ringkas dan mudah dipahami.
+2. Tampilkan struktur folder proyek.
+3. Tuliskan kode setiap file secara lengkap, bersih, dan diberi komentar yang jelas langkah demi langkah.
