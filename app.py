@@ -144,4 +144,4 @@ def health_check():
 if __name__ == "__main__":
     print(f"Memulai Server Chatbot RidwanStore AI...")
     print(f"Buka browser di: http://127.0.0.1:5000")
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=5000, debug=False)
